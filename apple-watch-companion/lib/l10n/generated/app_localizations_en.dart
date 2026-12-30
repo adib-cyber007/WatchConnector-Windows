@@ -1,0 +1,3533 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get notificationImages => 'Include Images & Stickers';
+
+  @override
+  String get nowPlayingEnabled => 'Now Playing controls';
+
+  @override
+  String get weatherMapsCompass => 'Weather, Maps and Compass';
+
+  @override
+  String get bluetoothAdapter => 'Bluetooth Adapter';
+
+  @override
+  String get bluetoothController => 'Bluetooth controller';
+
+  @override
+  String get refreshBluetoothAdapters => 'Refresh Adapters';
+
+  @override
+  String get bluetoothAdaptersLoading => 'Looking for Bluetooth adapters…';
+
+  @override
+  String get bluetoothAdaptersEmpty =>
+      'No Bluetooth adapters found. Connect an adapter and refresh the list.';
+
+  @override
+  String get bluetoothAdapterChoiceHint =>
+      'Choose an adapter for your Watch. Your choice is saved for future connections.';
+
+  @override
+  String get bluetoothAdapterDisconnectHint =>
+      'Disconnect your Watch before changing the Bluetooth adapter.';
+
+  @override
+  String get bluetoothAdapterMissing => 'Saved adapter unavailable';
+
+  @override
+  String get bluetoothAdapterMissingHint =>
+      'Reconnect your saved adapter or choose another one. Your Watch pairing is preserved.';
+
+  @override
+  String get bluetoothAdapterDiscoveryFailed =>
+      'Could not read Bluetooth adapters. Check that BlueZ is running, then refresh the list.';
+
+  @override
+  String get bluetoothAdapterSaveFailed =>
+      'Could not read or save the adapter preference. Check access to the application state folder, then select an adapter again.';
+
+  @override
+  String get bluetoothAdapterSaved => 'Bluetooth adapter saved.';
+
+  @override
+  String get opticalScanTitle => 'Pair Apple Watch';
+
+  @override
+  String get opticalPairWithCamera => 'Pair with Camera';
+
+  @override
+  String get opticalScanHint =>
+      'Keep the pairing animation inside the frame, then tap Scan. Hold your phone steady while it reads the code.';
+
+  @override
+  String get opticalScan => 'Scan';
+
+  @override
+  String get opticalNoMatch =>
+      'No pairing animation found. Point the camera at your Watch and try again.';
+
+  @override
+  String get opticalRecognizedTitle => 'Apple Watch Found';
+
+  @override
+  String opticalRecognizedDetail(String name) {
+    return 'Pairing code recognized for $name. Bluetooth authentication is the next step.';
+  }
+
+  @override
+  String opticalReplaceDetail(String name) {
+    return 'Code recognized for $name. Your Watch must be waiting for a new pair. The previous encrypted pair will be backed up before replacement.';
+  }
+
+  @override
+  String get opticalReplacePair => 'Replace Saved Pair';
+
+  @override
+  String get opticalStartPairing => 'Pair Watch';
+
+  @override
+  String opticalAnalyzedFrames(int count) {
+    return '$count frames analyzed';
+  }
+
+  @override
+  String get opticalPairingLab => 'Optical Pairing Lab';
+
+  @override
+  String get opticalCaptureHint =>
+      'Keep the pairing animation inside the frame. Capture a short sample to test the optical decoder. Recognition is not yet enabled. The sample is deleted when you leave this screen.';
+
+  @override
+  String get opticalCameraError =>
+      'Camera capture failed. Check camera permission and try again.';
+
+  @override
+  String opticalFrames(int count) {
+    return '$count frames captured';
+  }
+
+  @override
+  String get opticalCapture => 'Capture Sample';
+
+  @override
+  String get opticalRetry => 'Try Again';
+
+  @override
+  String get opticalStopCapture => 'Stop Capture';
+
+  @override
+  String get backendFeatures => 'Available Features';
+
+  @override
+  String get backendFeaturesHint =>
+      'Availability describes this backend\'s implemented services. A connection does not guarantee every watchOS feature, device or firmware version is supported.';
+
+  @override
+  String get backendFeaturesUnknown =>
+      'Feature capabilities have not been received from the connection service yet.';
+
+  @override
+  String get featureNotSupported => 'Not supported yet';
+
+  @override
+  String get phoneFindFeature => 'Find Phone';
+
+  @override
+  String get ok => 'OK';
+
+  @override
+  String get rightWrist => 'Right wrist';
+
+  @override
+  String get rotateScreen180 => 'Rotate screen 180°';
+
+  @override
+  String get message24Hourtime => '24-hour time';
+
+  @override
+  String get readyToConnect => 'Ready to connect';
+
+  @override
+  String get workout => 'Workout';
+
+  @override
+  String get activity => 'Activity';
+
+  @override
+  String get heartRate => 'Heart Rate';
+
+  @override
+  String get music => 'Music';
+
+  @override
+  String get messages => 'Messages';
+
+  @override
+  String get phone => 'Phone';
+
+  @override
+  String get weather => 'Weather';
+
+  @override
+  String get maps => 'Maps';
+
+  @override
+  String get battery => 'Battery';
+
+  @override
+  String get message72Bpm => '72 bpm';
+
+  @override
+  String get message21Sunny => '+21° Sunny';
+
+  @override
+  String get compass => 'Compass';
+
+  @override
+  String get message124Se182M => '124° SE • 182 m';
+
+  @override
+  String get outdoorRun => 'Outdoor Run';
+
+  @override
+  String get nowPlaying => 'Now Playing';
+
+  @override
+  String get calendar => 'Calendar';
+
+  @override
+  String get meetingAt1930 => 'Meeting at 19:30';
+
+  @override
+  String get custom => 'Custom';
+
+  @override
+  String get imported => 'Imported';
+
+  @override
+  String gb(String value0) {
+    return '$value0 GB';
+  }
+
+  @override
+  String mb(String value0) {
+    return '$value0 MB';
+  }
+
+  @override
+  String kb(String value0) {
+    return '$value0 KB';
+  }
+
+  @override
+  String b(String value0) {
+    return '$value0 B';
+  }
+
+  @override
+  String get discover => 'Discover';
+
+  @override
+  String get newInWatchos11 => 'WATCH COMPANION';
+
+  @override
+  String get appleWatchUltra2OnAndroid => 'Apple Watch Companion';
+
+  @override
+  String get syncNotificationsCallsWorkoutsAndWatchFacesWithYour =>
+      'Connect your Apple Watch using your phone or desktop. See Available Features in My Watch for the services implemented by your connection backend.';
+
+  @override
+  String get guidesTips => 'GUIDES & TIPS';
+
+  @override
+  String get gesturesControls => 'Gestures & Controls';
+
+  @override
+  String get doubleTapDigitalCrownAndActionButton =>
+      'Double Tap, Digital Crown, and Action Button';
+
+  @override
+  String get notificationMirroring => 'Notification Mirroring';
+
+  @override
+  String get setUpSmsCallsAndMessagingApps =>
+      'Choose which apps mirror alerts to your watch';
+
+  @override
+  String get resources => 'RESOURCES';
+
+  @override
+  String get halSupportDiagnostics => 'HAL Support & Diagnostics';
+
+  @override
+  String get appleWatchUltra2Controls => 'Apple Watch Controls';
+
+  @override
+  String get useDoubleTapTheDigitalCrownAndTheOrange =>
+      'Use Double Tap, the Digital Crown, and the Action button (Ultra models).';
+
+  @override
+  String get essentialGestures => 'ESSENTIAL GESTURES';
+
+  @override
+  String get doubleTap => 'Double Tap';
+
+  @override
+  String get tapYourIndexFingerAndThumbTogetherTwiceTo =>
+      'Tap your index finger and thumb together twice to answer a call, stop a timer, or scroll the Smart Stack.';
+
+  @override
+  String get turnToScrollThroughListsAndZoomOrPress =>
+      'Turn to scroll through lists and zoom, or press to return to the watch face.';
+
+  @override
+  String get orangeActionButton => 'Orange Action Button';
+
+  @override
+  String get startAWorkoutMarkAWaypointOrHoldTo =>
+      'Start a workout, mark a waypoint, or hold to activate the 86 dB siren.';
+
+  @override
+  String get waterLock => 'Water Lock';
+
+  @override
+  String get preventsAccidentalTouchesInWaterUseTheDigitalCrown =>
+      'Prevents accidental touches in water. Use the Digital Crown to unlock the screen and eject water.';
+
+  @override
+  String get faceGallery => 'Face Gallery';
+
+  @override
+  String get save => 'SAVE';
+
+  @override
+  String get reset => 'Reset';
+
+  @override
+  String get nightMode => 'Night Mode';
+
+  @override
+  String get bezelStyle => 'BEZEL STYLE';
+
+  @override
+  String get seconds => 'Seconds';
+
+  @override
+  String get exportWatchfacePackage => 'Export .watchface Package';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get topSubdial => 'Top Subdial';
+
+  @override
+  String get topLeft => 'Top Left';
+
+  @override
+  String get topRight => 'Top Right';
+
+  @override
+  String get center => 'Center';
+
+  @override
+  String get bottomLeft => 'Bottom Left';
+
+  @override
+  String get bottomRight => 'Bottom Right';
+
+  @override
+  String get bottomSubdial => 'Bottom Subdial';
+
+  @override
+  String get bezel => 'Bezel';
+
+  @override
+  String get import => 'Import';
+
+  @override
+  String get myWatch => 'My Watch';
+
+  @override
+  String get about => 'About';
+
+  @override
+  String get general => 'General';
+
+  @override
+  String get name => 'Name';
+
+  @override
+  String get model => 'Model';
+
+  @override
+  String get modelNumber => 'Model Number';
+
+  @override
+  String get watchCase => 'Case';
+
+  @override
+  String get watchosVersion => 'watchOS Version';
+
+  @override
+  String get serialNumber => 'Serial Number';
+
+  @override
+  String get networkAddresses => 'Network Addresses';
+
+  @override
+  String get wiFiAddress => 'Wi-Fi Address';
+
+  @override
+  String get storage => 'Storage';
+
+  @override
+  String get available => 'Available';
+
+  @override
+  String get songs => 'Songs';
+
+  @override
+  String get photos => 'Photos';
+
+  @override
+  String get userApps => 'User Apps';
+
+  @override
+  String get action => 'ACTION';
+
+  @override
+  String get stopwatch => 'Stopwatch';
+
+  @override
+  String get backtrack => 'Backtrack';
+
+  @override
+  String get flashlight => 'Flashlight';
+
+  @override
+  String get holdForSiren => 'Hold for Siren';
+
+  @override
+  String version(String value0, String value1) {
+    return '$value0 • Version $value1';
+  }
+
+  @override
+  String get brightness => 'BRIGHTNESS';
+
+  @override
+  String get textSize => 'TEXT SIZE';
+
+  @override
+  String get boldText => 'Bold Text';
+
+  @override
+  String get wakeOnWristRaise => 'Wake on Wrist Raise';
+
+  @override
+  String get wakeDuration => 'Wake Duration';
+
+  @override
+  String get fallDetection => 'FALL DETECTION';
+
+  @override
+  String get crashDetection => 'CRASH DETECTION';
+
+  @override
+  String get softwareUpdate => 'Software Update';
+
+  @override
+  String get orientationTime => 'Orientation & Time';
+
+  @override
+  String get leftWrist => 'Left wrist';
+
+  @override
+  String get notReceived => 'Not received';
+
+  @override
+  String get backgroundAppRefresh => 'Background App Refresh';
+
+  @override
+  String get on => 'On';
+
+  @override
+  String get off => 'Off';
+
+  @override
+  String get airplaneMode => 'Airplane Mode';
+
+  @override
+  String get activityHealth => 'Activity & Health';
+
+  @override
+  String get noHealthDataReceivedFromTheWatchYet =>
+      'No health data received from the watch yet.';
+
+  @override
+  String get watchMeasurements => 'WATCH MEASUREMENTS';
+
+  @override
+  String get bpm => 'bpm';
+
+  @override
+  String get steps => 'Steps';
+
+  @override
+  String km(String value0) {
+    return '$value0 km';
+  }
+
+  @override
+  String get move => 'Move';
+
+  @override
+  String kcal(String value0, String value1) {
+    return '$value0 / $value1 kcal';
+  }
+
+  @override
+  String get exercise => 'Exercise';
+
+  @override
+  String min(String value0, String value1) {
+    return '$value0 / $value1 min';
+  }
+
+  @override
+  String get stand => 'Stand';
+
+  @override
+  String hr(String value0, String value1) {
+    return '$value0 / $value1 hr';
+  }
+
+  @override
+  String get activityRings => 'ACTIVITY RINGS';
+
+  @override
+  String get standReminders => 'Stand Reminders';
+
+  @override
+  String get remindsYouToStandAndMove10MinutesBefore =>
+      'Reminds you to stand and move 10 minutes before the end of each hour.';
+
+  @override
+  String get dailyCoaching => 'Daily Coaching';
+
+  @override
+  String get goalCompletions => 'Goal Completions';
+
+  @override
+  String get heartBreathing => 'HEART & BREATHING';
+
+  @override
+  String get highHeartRateNotifications => 'High Heart Rate Notifications';
+
+  @override
+  String bpm2(String value0) {
+    return '> $value0 bpm';
+  }
+
+  @override
+  String get lowHeartRateNotifications => 'Low Heart Rate Notifications';
+
+  @override
+  String bpm3(String value0) {
+    return '< $value0 bpm';
+  }
+
+  @override
+  String get bloodOxygen => 'Blood Oxygen';
+
+  @override
+  String get sleepTracking => 'Sleep Tracking';
+
+  @override
+  String get allWatches => 'All Watches';
+
+  @override
+  String get connected => 'Connected';
+
+  @override
+  String get disconnected => 'Disconnected';
+
+  @override
+  String get notifications => 'Notifications';
+
+  @override
+  String get installedOnAppleWatch => 'INSTALLED ON APPLE WATCH';
+
+  @override
+  String get installed => 'Installed';
+
+  @override
+  String get hidden => 'Hidden';
+
+  @override
+  String get notificationIndicator => 'Notification Indicator';
+
+  @override
+  String get notificationPrivacy => 'Notification Privacy';
+
+  @override
+  String get mirrorPhoneAlerts => 'MIRROR PHONE ALERTS';
+
+  @override
+  String get mail => 'Mail';
+
+  @override
+  String get sendTestNotification => 'Send Test Notification';
+
+  @override
+  String get testMessage => 'Test Message';
+
+  @override
+  String get unlockWithPhone => 'Unlock with Phone';
+
+  @override
+  String get wristDetection => 'WRIST DETECTION';
+
+  @override
+  String get checkingForUpdates => 'Checking for updates…';
+
+  @override
+  String get yourAppleWatchSoftwareIsUpToDate =>
+      'Your Apple Watch software is up to date.';
+
+  @override
+  String get checkAgain => 'Check Again';
+
+  @override
+  String get alertVolume => 'ALERT VOLUME';
+
+  @override
+  String get silentMode => 'Silent Mode';
+
+  @override
+  String get hapticAlerts => 'Haptic Alerts';
+
+  @override
+  String get prominent => 'Prominent';
+
+  @override
+  String get crownHaptics => 'Crown Haptics';
+
+  @override
+  String get systemHaptics => 'System Haptics';
+
+  @override
+  String get coverToMute => 'Cover to Mute';
+
+  @override
+  String get watchStorage => 'WATCH STORAGE';
+
+  @override
+  String get reclaimable => 'Reclaimable';
+
+  @override
+  String get purgeableData => 'Purgeable Data';
+
+  @override
+  String get watchContent => 'WATCH CONTENT';
+
+  @override
+  String get pairAppleWatch => 'Pair Apple Watch';
+
+  @override
+  String get alwaysOnDisplay => 'Always-On Display';
+
+  @override
+  String get exclusiveAppleWatchUltraFacesWithACustomizableBezel =>
+      'Exclusive Apple Watch Ultra faces with a customizable bezel, Night Mode, and 8 complications.';
+
+  @override
+  String get modular => 'Modular';
+
+  @override
+  String get largeInformationBlocksAndGraphsForDataAtA =>
+      'Large information blocks and graphs for data at a glance.';
+
+  @override
+  String get classic => 'Classic';
+
+  @override
+  String get traditionalAnalogFacesWithRomanAndArabicNumerals =>
+      'Traditional analog faces with Roman and Arabic numerals.';
+
+  @override
+  String get infographAstronomy => 'Infograph & Astronomy';
+
+  @override
+  String get detailedAstronomicalAndWeatherDisplays =>
+      'Detailed astronomical and weather displays.';
+
+  @override
+  String get activityNike => 'Activity & Nike';
+
+  @override
+  String get activityRingsWorkoutsAndSportsMetrics =>
+      'Activity rings, workouts, and sports metrics.';
+
+  @override
+  String get wayfinderAlpine => 'Wayfinder Alpine';
+
+  @override
+  String get wayfinderNightMode => 'Wayfinder Night Mode';
+
+  @override
+  String get modularDuo => 'Modular Duo';
+
+  @override
+  String get modularMulticolor => 'Modular Multicolor';
+
+  @override
+  String get california => 'California';
+
+  @override
+  String get californiaOcean => 'California Ocean';
+
+  @override
+  String get chronographPro => 'Chronograph Pro';
+
+  @override
+  String get infograph => 'Infograph';
+
+  @override
+  String get solarDial => 'Solar Dial';
+
+  @override
+  String get activityAnalog => 'Activity Analog';
+
+  @override
+  String get modularUltra => 'Modular Ultra';
+
+  @override
+  String get activityDigital => 'Activity Digital';
+
+  @override
+  String get collectionReceivedFromTheWatch =>
+      'Collection received from the watch.';
+
+  @override
+  String get connectionChangedRefreshAgain =>
+      'Connection changed. Refresh again.';
+
+  @override
+  String get waitingForTheWatchFaceCollection =>
+      'Waiting for the watch face collection…';
+
+  @override
+  String get requestNotSentCheckTheConnection =>
+      'Request not sent. Check the connection.';
+
+  @override
+  String get newCollectionNotReceivedYetRefreshAgain =>
+      'New collection not received yet. Refresh again.';
+
+  @override
+  String get myFaces => 'My Faces';
+
+  @override
+  String myFacesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'My Faces · $count',
+      one: 'My Faces · 1',
+      zero: 'My Faces · 0',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get collectionNotReceivedYet => 'Collection not received yet';
+
+  @override
+  String get partialCollectionReceived => 'Partial collection received';
+
+  @override
+  String get collectionIsEmpty => 'Collection is empty';
+
+  @override
+  String face(String value0) {
+    return 'Face $value0';
+  }
+
+  @override
+  String get selectedOnWatch => 'Selected on watch';
+
+  @override
+  String get createCopy => 'Create Copy';
+
+  @override
+  String get refreshFromWatch => 'Refresh from Watch';
+
+  @override
+  String get enable => 'Enable';
+
+  @override
+  String get disable => 'Disable';
+
+  @override
+  String get commandSentWaitingForTheWatchResult =>
+      'Command sent. Waiting for the watch result.';
+
+  @override
+  String get commandNotSentCheckTheConnection =>
+      'Command not sent. Check the connection.';
+
+  @override
+  String get watchSettings => 'WATCH SETTINGS';
+
+  @override
+  String get valuesComeFromWatchMessagesNotReceivedMeansThe =>
+      'Values come from watch messages. “Not received” means the watch has not reported this setting yet.';
+
+  @override
+  String get connectYourWatchToChangeSettings =>
+      'Connect your watch to change settings.';
+
+  @override
+  String get stopNotConfirmed => 'Stop not confirmed';
+
+  @override
+  String get couldNotOpenFlashlightPermission =>
+      'Could not open flashlight permission';
+
+  @override
+  String get phoneServiceUnavailable => 'Phone service unavailable';
+
+  @override
+  String get alertStatusIsStale => 'Alert status is stale';
+
+  @override
+  String get flashlightIsOn => 'Flashlight is on';
+
+  @override
+  String get soundAndFlashlightAreOn => 'Sound and flashlight are on';
+
+  @override
+  String get soundAlertStarted => 'Sound alert started';
+
+  @override
+  String get lastAlertDidNotStart => 'Last alert did not start';
+
+  @override
+  String get requestHadNoSoundOrFlashlight =>
+      'Request had no sound or flashlight';
+
+  @override
+  String get alertStopped => 'Alert stopped';
+
+  @override
+  String get noAlertIsRunning => 'No alert is running';
+
+  @override
+  String get findPhoneFromWatch => 'Find Phone from Watch';
+
+  @override
+  String get localApkTest => 'Local APK Test';
+
+  @override
+  String get stopping => 'Stopping…';
+
+  @override
+  String get stopAlert => 'Stop Alert';
+
+  @override
+  String get cameraPermissionIsRequiredToFindYourPhoneWith =>
+      'Camera permission is required to find your phone with the flashlight.';
+
+  @override
+  String get allowFlashlight => 'Allow Flashlight';
+
+  @override
+  String get incline42 => 'INCLINE 42°';
+
+  @override
+  String get north124 => 'NORTH 124°';
+
+  @override
+  String get message182M => '182 M';
+
+  @override
+  String get activity2 => 'ACTIVITY';
+
+  @override
+  String get message620800Kcal => '620 / 800 KCAL';
+
+  @override
+  String get today => 'TODAY';
+
+  @override
+  String get message1930Meeting => '19:30 MEETING';
+
+  @override
+  String get watchSync => 'Watch Sync';
+
+  @override
+  String get message72Bpm5Minago => '72 BPM • 5 min ago';
+
+  @override
+  String get theWatchHasNotRepliedYetRefreshAgain =>
+      'The watch has not replied yet. Refresh again.';
+
+  @override
+  String get dataUpdated => 'Data updated';
+
+  @override
+  String get couldNotSendRequest => 'Could not send request';
+
+  @override
+  String get noWatchDataYet => 'No watch data yet';
+
+  @override
+  String telemetryStatusTime(
+    String value0,
+    String value1,
+    String value2,
+    String value3,
+  ) {
+    return '$value0 · $value1:$value2:$value3';
+  }
+
+  @override
+  String get chargingUnknown => 'charging unknown';
+
+  @override
+  String get charging => 'charging';
+
+  @override
+  String get notCharging => 'not charging';
+
+  @override
+  String get battery2 => 'Battery: —';
+
+  @override
+  String batteryReading(String value0, String value1, String value2) {
+    return '$value0: $value1% · $value2';
+  }
+
+  @override
+  String get noConnectionToWatch => 'No connection to watch';
+
+  @override
+  String get waitingForWatchReply => 'Waiting for watch reply…';
+
+  @override
+  String get refreshData => 'Refresh Data';
+
+  @override
+  String get updated => 'Updated';
+
+  @override
+  String get dataIsStale => 'Data is stale';
+
+  @override
+  String get battery3 => 'Battery';
+
+  @override
+  String get lastBattery => 'Last battery';
+
+  @override
+  String get live => 'LIVE';
+
+  @override
+  String get bluetooth => 'Bluetooth';
+
+  @override
+  String get wiFi => 'Wi-Fi';
+
+  @override
+  String get digitalCrown => 'Digital Crown';
+
+  @override
+  String get appleWatch => 'Apple Watch';
+
+  @override
+  String get watch => 'Watch';
+
+  @override
+  String get ultra => 'Ultra';
+
+  @override
+  String get wayfinder => 'Wayfinder';
+
+  @override
+  String get ultraModular => 'Ultra Modular';
+
+  @override
+  String get ultraModularTrail => 'Ultra Modular Trail';
+
+  @override
+  String get nikeBounceVolt => 'Nike Bounce Volt';
+
+  @override
+  String get appleMusic => 'Apple Music';
+
+  @override
+  String get appleAccount => 'Apple Account';
+
+  @override
+  String get watchConnection => 'Watch connection';
+
+  @override
+  String get savedWatch => 'Saved watch';
+
+  @override
+  String get noPairedWatch => 'No paired watch';
+
+  @override
+  String get noPairedWatchHint =>
+      'Keep your watch nearby and put it in pairing mode to begin.';
+
+  @override
+  String get bridgeUnavailable => 'Bridge is unavailable';
+
+  @override
+  String get bridgeUnavailableHint =>
+      'Install the matching Bridge backend to connect your watch.';
+
+  @override
+  String get identityLoading => 'Reading saved pairing…';
+
+  @override
+  String get identityReadError =>
+      'The saved pairing is unavailable. Check diagnostics before starting a new pair.';
+
+  @override
+  String get connectWatch => 'Connect';
+
+  @override
+  String get disconnectWatch => 'Disconnect';
+
+  @override
+  String get connectionConnecting => 'Connecting…';
+
+  @override
+  String get connectionStopping => 'Disconnecting…';
+
+  @override
+  String get connectionPermissions => 'Allow Bluetooth access';
+
+  @override
+  String get resumeWatchSetup => 'Continue setup';
+
+  @override
+  String get finishWatchSetup => 'Finish setup';
+
+  @override
+  String get watchStillSettingUp => 'My watch still shows setup';
+
+  @override
+  String get resumeWatchSync => 'Resume synchronization';
+
+  @override
+  String get resumeWatchSyncHint =>
+      'Use this only if your watch still displays setup. If its watch face is visible, finish setup instead.';
+
+  @override
+  String get confirmWatchFace => 'The watch face is visible';
+
+  @override
+  String get confirmWatchFaceHint =>
+      'Confirm only after your watch shows its watch face. The current setup connection will be stopped safely.';
+
+  @override
+  String get confirmWatchFaceQuestion => 'Does your watch show its watch face?';
+
+  @override
+  String get confirmWatchFaceDetail =>
+      'This saves normal connection mode for the current activated pair.';
+
+  @override
+  String get connectionRequestAccepted =>
+      'Request accepted. Waiting for the watch…';
+
+  @override
+  String get connectionRequestRejected =>
+      'Request not accepted. Check the current connection and diagnostics.';
+
+  @override
+  String get connectionPermissionRequired =>
+      'Allow Bluetooth access, then try again.';
+
+  @override
+  String get connectionBusy =>
+      'A connection or setup operation is already running.';
+
+  @override
+  String get syncCurrentWifi => 'Send phone Wi-Fi network';
+
+  @override
+  String get wifiReceiptHint =>
+      'The network is queued for delivery. Verify it in Settings → Wi-Fi on your watch.';
+
+  @override
+  String get watchDiagnostics => 'Connection diagnostics';
+
+  @override
+  String get bridgeJournal => 'Bridge journal';
+
+  @override
+  String get copyBridgeJournal => 'Copy journal';
+
+  @override
+  String get journalCopied => 'Journal copied';
+
+  @override
+  String get advancedConnectionTools => 'Advanced connection tools';
+
+  @override
+  String get stockBondAudit => 'Audit system Bluetooth bond';
+
+  @override
+  String get stockBondImport => 'Import system Bluetooth bond';
+
+  @override
+  String get stockIdentityAlignment => 'Align system Bluetooth identity';
+
+  @override
+  String get stockReconnectProbe => 'Test system reconnect';
+
+  @override
+  String get advancedToolHint =>
+      'These tools require the connection to be stopped and system Bluetooth to be off.';
+
+  @override
+  String get advancedToolQuestion => 'Run this connection tool?';
+
+  @override
+  String get advancedToolDetail =>
+      'The backend validates the saved pair and Bluetooth state before running.';
+
+  @override
+  String get pairingDiscovering => 'Looking for a watch…';
+
+  @override
+  String get pairingConnecting => 'Connecting to the discovered watch…';
+
+  @override
+  String get pairingSecurity => 'Establishing a secure pair…';
+
+  @override
+  String get pairingActivation => 'Activating with Apple…';
+
+  @override
+  String get pairingIds => 'Connecting watch services…';
+
+  @override
+  String get pairingRegistry => 'Reading watch configuration…';
+
+  @override
+  String get pairingConfiguring => 'Applying watch settings…';
+
+  @override
+  String get pairingActivated => 'Watch activated';
+
+  @override
+  String get pairingCheckWatch =>
+      'Initial synchronization sent. Check your watch.';
+
+  @override
+  String get pairingVerifyReconnect =>
+      'Watch setup observed. Connection verification pending.';
+
+  @override
+  String get pairingPaused => 'Setup connection stopped';
+
+  @override
+  String get watchActivatedHint =>
+      'Activation is complete. Confirm below when your watch shows its watch face.';
+
+  @override
+  String get confirmWatchFaceActiveDetail =>
+      'This will disconnect the setup session safely and save normal connection mode for this activated pair.';
+
+  @override
+  String get pairingSync => 'Synchronizing watch setup…';
+
+  @override
+  String get pairingVerified => 'Watch setup complete';
+
+  @override
+  String get pairingFailed =>
+      'The setup session ended with an error. Check the journal.';
+
+  @override
+  String get pairingIdle => 'No setup session is running.';
+
+  @override
+  String get pairingStarting => 'Starting the watch session…';
+
+  @override
+  String get pairingPinHint =>
+      'Enter the six-digit code displayed on your watch.';
+
+  @override
+  String get pairingCheckingCode => 'Checking the watch code…';
+
+  @override
+  String get pairingCodeVerifiedBondPending =>
+      'Watch code verified. Bluetooth bonding is not available in this build yet.';
+
+  @override
+  String get macosPairingBootstrapRestricted =>
+      'macOS restricts the Bluetooth channel required for watch pairing. See Diagnostics for details.';
+
+  @override
+  String get windowsPairingBootstrapRestricted =>
+      'Bluetooth discovery and connection are available. Windows does not expose the channel required for Apple Watch pairing in this build.';
+
+  @override
+  String get windowsRawHciRequired =>
+      'Full Watch pairing requires the bundled protocol runtime and signed UsbDk 1.0.21. Version 1.0.22 is blocked because it can crash Windows. Select a USB Bluetooth adapter; it is reserved for the Watch during the session.';
+
+  @override
+  String get sendWatchPin => 'Send code';
+
+  @override
+  String get pairingCodeOnlyHint =>
+      'On this computer, pair using the six-digit code shown on your watch.';
+
+  @override
+  String get findNearbyWatch => 'Find a Watch';
+
+  @override
+  String get bluetoothLinkConnected => 'Bluetooth link connected';
+
+  @override
+  String get watchPairingUnavailable =>
+      'Watch pairing services are not available on this platform yet.';
+
+  @override
+  String get activationOwnerInput => 'Apple requires owner confirmation';
+
+  @override
+  String get activationCredentialsHint =>
+      'Credentials are sent to Apple\'s activation service and are not saved by Companion.';
+
+  @override
+  String get submitActivation => 'Continue activation';
+
+  @override
+  String get retryActivation => 'Retry activation';
+
+  @override
+  String get stopSetup => 'Stop setup';
+
+  @override
+  String get pairedIdentity => 'Pairing ID';
+
+  @override
+  String get hardwareIdentity => 'Hardware identifier';
+
+  @override
+  String get systemBuild => 'System build';
+
+  @override
+  String get pendingWatchSetup => 'This saved pair has not finished setup.';
+
+  @override
+  String get oneWatchBackend =>
+      'The backend currently stores one pairing. A saved pair is retained when disconnected.';
+
+  @override
+  String get chooseDiscoveredWatch =>
+      'Choose a watch found nearby. Only supported setup advertisements are listed.';
+
+  @override
+  String get desktopCoreUnavailable =>
+      'The connection service could not start. See Diagnostics for details.';
+
+  @override
+  String get manageWatchFaces => 'Manage Watch Faces';
+
+  @override
+  String get nativeFaceChangesConfirmed => 'Changes confirmed by the watch.';
+
+  @override
+  String get nativeFaceWaiting => 'Waiting for the watch to confirm changes…';
+
+  @override
+  String get nativeFaceSaving => 'Saving changes…';
+
+  @override
+  String get nativeFaceRetry => 'Retry';
+
+  @override
+  String get nativeFaceEditPending =>
+      'Changes saved on this device. Waiting for the watch…';
+
+  @override
+  String get nativeFaceSaveFailed =>
+      'Changes could not be saved on this device. Keep this editor open and retry.';
+
+  @override
+  String get nativeFaceEditUncertain =>
+      'Changes are saved on this device, but the watch has not confirmed them. Retry to send them again.';
+
+  @override
+  String get nativeFaceRejected =>
+      'Changes were not sent. Refresh the collection and try again.';
+
+  @override
+  String get nativeFaceUnknown =>
+      'The result is not confirmed. Refresh before making another change.';
+
+  @override
+  String get nativeFaceCustomization => 'Customization';
+
+  @override
+  String get nativeFaceComplications => 'Complications';
+
+  @override
+  String get nativeFaceSetActive => 'Set as Current Face';
+
+  @override
+  String get nativeFaceDelete => 'Delete Watch Face';
+
+  @override
+  String get nativeFaceDeleteQuestion => 'Delete this watch face?';
+
+  @override
+  String get nativeFaceDeleteDetail =>
+      'The remaining faces will stay on the watch. The last face cannot be deleted.';
+
+  @override
+  String get nativeFaceMoveEarlier => 'Move Earlier';
+
+  @override
+  String get nativeFaceMoveLater => 'Move Later';
+
+  @override
+  String get nativeFaceConfiguration => 'Native Configuration';
+
+  @override
+  String get nativeFaceApply => 'Apply to Watch';
+
+  @override
+  String get nativeFaceValueHint =>
+      'Enter a JSON value. Strings must be quoted; numbers and booleans use JSON notation.';
+
+  @override
+  String get nativeFaceInvalidValue => 'Invalid configuration value';
+
+  @override
+  String get nativeFaceConfigurationUnavailable =>
+      'Update Bridge and refresh the collection to load this face’s configuration.';
+
+  @override
+  String get nativeFaceFileSaved => 'Watch face file saved';
+
+  @override
+  String get nativeFaceFileError =>
+      'Could not open or save the watch face file';
+
+  @override
+  String get nativeFaceResourceExportUnavailable =>
+      'This face may need photos or other resources. Export is unavailable until the complete native package can be read.';
+
+  @override
+  String get nativeFaceComplicationHint =>
+      'Choose a compatible complication from the watch\'s catalog or an existing face. Saved settings and native intents are preserved.';
+
+  @override
+  String get nativeFaceComplicationCatalogPartial =>
+      'Some descriptors are unavailable. Refresh the collection to update compatible choices.';
+
+  @override
+  String get nativeFaceComplicationVariantsMissing =>
+      'Some complications on these faces have not supplied their available variants. You can still use their current settings.';
+
+  @override
+  String get nativeFaceNoComplication => 'None';
+
+  @override
+  String get nativeFaceUnknownComplication => 'Unknown complication';
+
+  @override
+  String get nativeFaceConflict =>
+      'This face changed or the watch reconnected. Open the face again before applying edits.';
+
+  @override
+  String get nativeFaceTimeStyle => 'Time Style';
+
+  @override
+  String get nativeFaceDialStyle => 'Dial Style';
+
+  @override
+  String get nativeFaceWaypoint => 'Waypoint';
+
+  @override
+  String get nativeFacePink => 'Pink';
+
+  @override
+  String get nativeFaceNeonGreen => 'Neon Green';
+
+  @override
+  String get nativeFaceOrange => 'Orange';
+
+  @override
+  String get nativeFacePinkSand => 'Pink / Sand';
+
+  @override
+  String get nativeFaceNeonGreenCloud => 'Neon Green / Cloud';
+
+  @override
+  String get nativeFaceOrangeLightSage => 'Orange / Light Sage';
+
+  @override
+  String get nativeFaceLightBlue => 'Light Blue';
+
+  @override
+  String get nativeFaceBrightBlue => 'Bright Blue';
+
+  @override
+  String get nativeFaceTerraCotta => 'Terra Cotta';
+
+  @override
+  String get nativeFaceTopLeft => 'Top Left';
+
+  @override
+  String get nativeFaceTop => 'Top';
+
+  @override
+  String get nativeFaceBottom => 'Bottom';
+
+  @override
+  String get nativeFaceTopRight => 'Top Right';
+
+  @override
+  String get nativeFaceBottomLeft => 'Bottom Left';
+
+  @override
+  String get nativeFaceBottomRight => 'Bottom Right';
+
+  @override
+  String get nativeFaceCenter => 'Center';
+
+  @override
+  String get nativeFaceNightMode => 'Night Mode';
+
+  @override
+  String get nativeFaceColor => 'Color';
+
+  @override
+  String get nativeFaceAutomatic => 'Automatic';
+
+  @override
+  String get nativeFaceLeft => 'Left';
+
+  @override
+  String get nativeFaceRight => 'Right';
+
+  @override
+  String nativeFacePalette(String number) {
+    return 'Palette $number';
+  }
+
+  @override
+  String nativeFaceSeasonalPalette(String number) {
+    return 'Seasonal $number';
+  }
+
+  @override
+  String get nativeFaceAdvanced => 'Advanced';
+
+  @override
+  String get nativeFaceEditHint =>
+      'Choose your settings, then apply them to your watch.';
+
+  @override
+  String get nativeFaceCopyHint =>
+      'Create a new face from one on your watch, or import a shared .watchface file.';
+
+  @override
+  String get nativeFaceLocalLibrary => 'Local Design Library';
+
+  @override
+  String get nativeFaceUnsaved => 'Discard unsaved changes?';
+
+  @override
+  String get nativeFaceDiscard => 'Discard';
+
+  @override
+  String get nativeFaceImport => 'Import Watch Face';
+
+  @override
+  String get nativeFaceSharedPreview => 'Shared preview';
+
+  @override
+  String get nativeFaceImportDone => 'Done';
+
+  @override
+  String get nativeFaceSharedPreviewUnavailable =>
+      'This file has no usable shared preview.';
+
+  @override
+  String get nativeFaceSharedPreviewHint =>
+      'Preview supplied with the file. Compatibility and successful installation are confirmed by your watch.';
+
+  @override
+  String get nativeFaceDraft => 'Unsaved changes';
+
+  @override
+  String get nativeFaceDigital => 'Digital';
+
+  @override
+  String get nativeFaceAnalog => 'Analog';
+
+  @override
+  String get nativeFaceAdd => 'Add Watch Face';
+
+  @override
+  String get nativeFaceAvailable => 'Available Faces';
+
+  @override
+  String get nativeFaceAddToWatch => 'Add to Watch';
+
+  @override
+  String get nativeFaceDefaultPreview => 'Default preview';
+
+  @override
+  String get nativeFacePreviewUnavailable =>
+      'Preview unavailable for these settings';
+
+  @override
+  String get nativeFaceStylePreview => 'Style preview';
+
+  @override
+  String get nativeFaceStylePreviewHint =>
+      'Sample time. Live data and complications appear on your watch.';
+
+  @override
+  String get nativeFaceSearch => 'Search';
+
+  @override
+  String get nativePhotoChoose => 'Choose Photo';
+
+  @override
+  String get nativePhotoCropHint =>
+      'Drag to frame your photo. Pinch or use the slider to zoom.';
+
+  @override
+  String nativeIntentSettings(String slot) {
+    return 'Settings for $slot';
+  }
+
+  @override
+  String nativeIntentParameterSeconds(String name) {
+    return '$name (seconds)';
+  }
+
+  @override
+  String nativeIntentDurationValue(String name, String seconds) {
+    return '$name: $seconds s';
+  }
+
+  @override
+  String get nativeIntentParameterInvalid =>
+      'Enter a finite duration within its supported range.';
+
+  @override
+  String get nativeIntentLocalDraft =>
+      'These settings are saved in your draft. Apply the face to send them to your watch.';
+
+  @override
+  String get nativePhotoZoom => 'Zoom';
+
+  @override
+  String get nativePhotoAspect => 'Frame Shape';
+
+  @override
+  String get nativePhotoKeepCrop => 'Keep Crop';
+
+  @override
+  String nativePhotoSelected(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count photos selected',
+      one: '1 photo selected',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get nativePhotoTimeAlignment => 'Time Alignment';
+
+  @override
+  String get nativePhotoLeading => 'Leading';
+
+  @override
+  String get nativePhotoTrailing => 'Trailing';
+
+  @override
+  String get nativePhotoTimeSize => 'Time Size';
+
+  @override
+  String get nativePhotoSmall => 'Small';
+
+  @override
+  String get nativePhotoMedium => 'Medium';
+
+  @override
+  String get nativePhotoLarge => 'Large';
+
+  @override
+  String get nativePhotoXLarge => 'XL';
+
+  @override
+  String get nativePhotoRemove => 'Remove Photo';
+
+  @override
+  String get nativeFaceShade => 'Shade';
+
+  @override
+  String get nativeFaceAddColors => 'Add Colors';
+
+  @override
+  String get nativeFaceColorsDone => 'Done';
+
+  @override
+  String get nativeFaceColorsSaveError => 'Could not save colors. Try again.';
+
+  @override
+  String get nativeFaceColorsPending =>
+      'Waiting for color settings from your Apple Watch.';
+
+  @override
+  String get nativeFaceColorsAwaiting => 'Sending colors to your Apple Watch.';
+
+  @override
+  String get nativeFaceColorsUncertain =>
+      'Your Apple Watch reported different colors.';
+
+  @override
+  String get nativeFaceColorsSent => 'Colors sent to your Apple Watch.';
+
+  @override
+  String get nativeFaceColorsDeliveryUncertain =>
+      'Color delivery could not be confirmed.';
+
+  @override
+  String get nativeFaceColorsRetry => 'Retry Color Sync';
+
+  @override
+  String get nativeFaceMonogram => 'Monogram';
+
+  @override
+  String get nativeMonogramDone => 'Done';
+
+  @override
+  String get nativeMonogramInvalid => 'This text cannot be used as a monogram.';
+
+  @override
+  String get nativeMonogramUnavailable =>
+      'Connect your Apple Watch to edit its monogram.';
+
+  @override
+  String get nativeMonogramSaveError =>
+      'Could not save the monogram. Try again.';
+
+  @override
+  String get nativeMonogramAwaiting =>
+      'Sending the monogram to your Apple Watch.';
+
+  @override
+  String get nativeMonogramDelivered =>
+      'Monogram delivered. Waiting for confirmation from your Apple Watch.';
+
+  @override
+  String get nativeMonogramUncertain => 'Monogram sync could not be confirmed.';
+
+  @override
+  String get nativeMonogramConfirmed =>
+      'Monogram confirmed by your Apple Watch.';
+
+  @override
+  String get nativeFaceSeeAllWatchFaces => 'See All Watch Faces';
+
+  @override
+  String get nativeFaceAllWatchFaces => 'All Watch Faces';
+
+  @override
+  String get nativeFaceLibraryEdit => 'Edit';
+
+  @override
+  String get nativeFaceLibraryDone => 'Done';
+
+  @override
+  String nativeFaceLibraryReorder(String face) {
+    return 'Reorder $face';
+  }
+
+  @override
+  String get notificationForwarding => 'Forward Phone Notifications';
+
+  @override
+  String get notificationForwardingDescription =>
+      'Forward notifications from Android apps to your Apple Watch. Existing notifications are restored silently after reconnecting.';
+
+  @override
+  String get notificationBridgeUnavailable =>
+      'Connect to an updated Android Bridge to configure forwarding.';
+
+  @override
+  String get notificationAccessRequired =>
+      'Allow notification access on your phone.';
+
+  @override
+  String get notificationForwardingPaused =>
+      'Notification forwarding is paused.';
+
+  @override
+  String get notificationListenerWaiting =>
+      'Waiting for Android notification access to connect.';
+
+  @override
+  String get notificationWatchWaiting =>
+      'Waiting for your Apple Watch to connect.';
+
+  @override
+  String get notificationForwardingReady =>
+      'Ready to forward phone notifications.';
+
+  @override
+  String get notificationAllowAccess => 'Allow Notification Access';
+
+  @override
+  String get notificationManageAccess => 'Manage Notification Access';
+
+  @override
+  String get notificationAccessDescription =>
+      'Enable Apple Watch Notification Mirror in Android settings.';
+
+  @override
+  String get notificationAccessFailed =>
+      'Could not open notification access settings.';
+
+  @override
+  String get notificationSettingsFailed =>
+      'Could not save notification settings. Try again.';
+
+  @override
+  String get notificationAppDiscovery =>
+      'Installed Android apps appear here immediately, with recently notified apps highlighted. Tap any app to customize alerts, grouping, or sound.';
+
+  @override
+  String get notificationNoApps => 'No apps observed yet';
+
+  @override
+  String notificationPending(int count) {
+    return '$count notifications or removals are waiting for delivery.';
+  }
+
+  @override
+  String get notificationTestDescription =>
+      'Send a test alert when forwarding is ready.';
+
+  @override
+  String get notificationTestBody =>
+      'This is a test notification from Watch Companion.';
+
+  @override
+  String get notificationQueued => 'Notification Queued';
+
+  @override
+  String get notificationQueuedDetails =>
+      'The test alert is queued for your Apple Watch. Check the watch to confirm it appears.';
+
+  @override
+  String get notificationTestFailed => 'Notification Not Queued';
+
+  @override
+  String get notificationTestFailedDetails =>
+      'Could not queue the test alert. Check your watch connection and try again.';
+
+  @override
+  String get notificationOnlyWhenLocked => 'Only When Phone Is Locked';
+
+  @override
+  String get notificationOnlyWhenLockedDescription =>
+      'Suppress Watch notification alerts while your phone screen is unlocked and active.';
+
+  @override
+  String get notificationSearchApps => 'Search apps';
+
+  @override
+  String get notificationFilterAll => 'All';
+
+  @override
+  String get notificationFilterActive => 'Active';
+
+  @override
+  String get notificationRetryPending => 'Retry Pending Delivery';
+
+  @override
+  String get notificationTestAcknowledged =>
+      'The Apple Watch acknowledged receipt over IDS. Check the watch screen to confirm it appeared.';
+
+  @override
+  String get notificationTestDeliveryFailed =>
+      'The test alert did not reach the Apple Watch in time. Check the watch connection and try again.';
+
+  @override
+  String get updateUnavailable =>
+      'Software updates are unavailable on this connection.';
+
+  @override
+  String get updateConnect => 'Connect your Apple Watch to check for updates.';
+
+  @override
+  String get updateUnknown => 'Waiting for the watch\'s update status.';
+
+  @override
+  String get updateIdle =>
+      'No update is currently selected. Check for updates to query Apple\'s catalog.';
+
+  @override
+  String get updateAvailable => 'Update available';
+
+  @override
+  String get updatePreparing => 'Downloading and preparing on your Apple Watch';
+
+  @override
+  String get updateWaitingPreparation => 'Waiting for preparation conditions';
+
+  @override
+  String get updatePrepared => 'Ready to install';
+
+  @override
+  String get updateWaitingInstallation => 'Waiting for installation conditions';
+
+  @override
+  String get updateInstalling => 'Installing on your Apple Watch';
+
+  @override
+  String get updateRestart =>
+      'Waiting for the watch to restart and confirm the new build';
+
+  @override
+  String get updateComplete => 'The watch has confirmed the installed build.';
+
+  @override
+  String get updateFailed =>
+      'The watch reported an update error. Refresh its status before continuing.';
+
+  @override
+  String get updateStalled => 'The watch reports that progress has stalled.';
+
+  @override
+  String updateStageProgress(String percent) {
+    return '$percent% of the current stage';
+  }
+
+  @override
+  String get updateRequirements =>
+      'Keep your watch on its charger with at least 50% battery and connected to Wi-Fi. Keep the companion nearby. Downloading, verification and installation are performed by the watch.';
+
+  @override
+  String get updateTerms =>
+      'Review and accept the update agreement in Settings → General → Software Update on your watch, then refresh here.';
+
+  @override
+  String get updateDownload => 'Download and Prepare';
+
+  @override
+  String get updateInstall => 'Install Update';
+
+  @override
+  String get updateRefresh => 'Refresh Status';
+
+  @override
+  String updateConfirm(String version, String build) {
+    return 'Install watchOS $version ($build)? The watch will restart. Keep it on the charger until installation finishes.';
+  }
+
+  @override
+  String get updateQueued =>
+      'Request queued. Waiting for confirmation from the watch.';
+
+  @override
+  String get updateNotQueued =>
+      'The request could not be queued. Refresh the watch\'s status and try again.';
+
+  @override
+  String get updateUnconfirmed =>
+      'Delivery is unconfirmed. Refresh status before issuing another command.';
+
+  @override
+  String get updateInstallUnconfirmed =>
+      'An installation request was already submitted. Refresh status or finish installation on the watch. The request will not be resent automatically.';
+
+  @override
+  String updateDownloadSize(String size) {
+    return 'Download: $size';
+  }
+
+  @override
+  String updateRequiredSpace(String size) {
+    return 'Required free space: $size';
+  }
+
+  @override
+  String get opticalCameraPermissionDenied =>
+      'Camera permission is required to scan the Apple Watch.';
+
+  @override
+  String get opticalNoCamera => 'No camera is available on this device.';
+
+  @override
+  String get filterJournal => 'Filter journal';
+
+  @override
+  String get jumpToBottom => 'Bottom';
+
+  @override
+  String get copiedToClipboard => 'Copied';
+
+  @override
+  String get noMatchingJournalLines => 'No matching log lines';
+
+  @override
+  String get watchConnectionSubtitle =>
+      'Pair, reconnect, and check bridge link status';
+
+  @override
+  String get includeLegacyWatches => 'Include Legacy Watches (watchOS 1–9)';
+
+  @override
+  String get includeLegacyWatchesSubtitle =>
+      'Experimental support for older Apple Watch models (Strategies 1–3).';
+
+  @override
+  String legacyStrategyBadge(String strategy) {
+    return 'Legacy $strategy';
+  }
+
+  @override
+  String get nativeFaceBuiltInSlot => 'Built-in';
+
+  @override
+  String get nativeFaceBuiltInSlotHint => 'Set on Apple Watch';
+
+  @override
+  String get sleepStages => 'SLEEP STAGES';
+
+  @override
+  String get sleepAsleep => 'Time Asleep';
+
+  @override
+  String get sleepAwake => 'Awake';
+
+  @override
+  String get sleepCore => 'Core';
+
+  @override
+  String get sleepDeep => 'Deep';
+
+  @override
+  String get sleepRem => 'REM';
+
+  @override
+  String get sleepUnspecified => 'Asleep (Unspecified)';
+
+  @override
+  String get sleepInBed => 'In Bed';
+
+  @override
+  String sleepCoverageGapNote(int minutes) {
+    return '$minutes min uncovered in session window';
+  }
+
+  @override
+  String sleepOverlapNote(int minutes) {
+    return '$minutes min overlapping stage rows resolved';
+  }
+
+  @override
+  String get healthSyncNow => 'Sync Now';
+
+  @override
+  String get healthSyncQueued => 'Health sync requested from Apple Watch.';
+
+  @override
+  String get healthSyncUnavailable =>
+      'Connect your Apple Watch to sync fresh Health data.';
+
+  @override
+  String get healthExport => 'Export';
+
+  @override
+  String get healthExportTitle => 'Export Health Data';
+
+  @override
+  String get healthExportJson => 'Export JSON';
+
+  @override
+  String get healthExportCsv => 'Export CSV';
+
+  @override
+  String get healthExportSaved => 'Health data saved.';
+
+  @override
+  String get healthExportFailed => 'Could not save health export.';
+
+  @override
+  String get healthCached => 'CACHED';
+
+  @override
+  String get healthToday => 'Today';
+
+  @override
+  String get healthSevenDays => '7 Days';
+
+  @override
+  String get healthActivitySection => 'ACTIVITY';
+
+  @override
+  String get healthVitalsSection => 'VITALS';
+
+  @override
+  String get healthWorkoutsSection => 'RECENT WORKOUTS';
+
+  @override
+  String get healthRestingHr => 'Resting HR';
+
+  @override
+  String get healthWalkingHr => 'Walking HR Avg';
+
+  @override
+  String get healthHrRecovery => 'HR Recovery';
+
+  @override
+  String get healthHrv => 'HRV (SDNN)';
+
+  @override
+  String get healthRespiratoryRate => 'Respiratory Rate';
+
+  @override
+  String get healthWristTemp => 'Wrist Temp';
+
+  @override
+  String get healthBodyTemp => 'Body Temp';
+
+  @override
+  String get healthVo2Max => 'Cardio Fitness';
+
+  @override
+  String get healthBloodPressure => 'Blood Pressure';
+
+  @override
+  String get healthBreathingDisturbances => 'Breathing Dist.';
+
+  @override
+  String get healthAudioExposure => 'Env. Sound';
+
+  @override
+  String get healthHeadphoneAudio => 'Headphone Audio';
+
+  @override
+  String get healthBodyMass => 'Weight';
+
+  @override
+  String get healthBodyFat => 'Body Fat';
+
+  @override
+  String get healthFlights => 'Flights';
+
+  @override
+  String get healthDistance => 'Distance';
+
+  @override
+  String get healthBasalEnergy => 'Resting Energy';
+
+  @override
+  String get healthDaylight => 'Daylight';
+
+  @override
+  String get healthMindful => 'Mindful';
+
+  @override
+  String get healthWater => 'Water';
+
+  @override
+  String get healthStandHoursStrip => 'Stand Hours (24h)';
+
+  @override
+  String healthTodayRange(String min, String max, String avg) {
+    return 'Today: $min–$max · Avg $avg';
+  }
+
+  @override
+  String get healthAlertsSevenDays => 'Health alerts (7d)';
+
+  @override
+  String healthAvgMaxHr(String avg, String max) {
+    return 'Avg $avg · Max $max bpm';
+  }
+
+  @override
+  String healthLastUpdated(String time, int samples) {
+    return 'Updated $time · $samples samples';
+  }
+
+  @override
+  String get healthGoalUnobserved => 'Goal not reported';
+
+  @override
+  String get healthThirtyDays => '30 Days';
+
+  @override
+  String get healthRingsPaused => 'Paused';
+
+  @override
+  String get healthEcgSection => 'ECG RECORDINGS';
+
+  @override
+  String healthEcgLeadLabel(String hz) {
+    return 'Lead I · $hz Hz';
+  }
+
+  @override
+  String get healthPerformanceSection => 'ULTRA & PERFORMANCE';
+
+  @override
+  String get healthRunningPower => 'Running Power';
+
+  @override
+  String get healthRunningSpeed => 'Running Speed';
+
+  @override
+  String get healthStrideLength => 'Stride Length';
+
+  @override
+  String get healthVerticalOscillation => 'Vertical Osc.';
+
+  @override
+  String get healthGroundContact => 'Ground Contact';
+
+  @override
+  String get healthCyclingPower => 'Cycling Power';
+
+  @override
+  String get healthCyclingSpeed => 'Cycling Speed';
+
+  @override
+  String get healthCyclingCadence => 'Cadence';
+
+  @override
+  String get healthCyclingFtp => 'Cycling FTP';
+
+  @override
+  String get healthUnderwaterDepth => 'Underwater Depth';
+
+  @override
+  String get healthWaterTemp => 'Water Temp';
+
+  @override
+  String get healthWalkingSpeed => 'Walking Speed';
+
+  @override
+  String get healthStepLength => 'Step Length';
+
+  @override
+  String get healthWalkingSteadiness => 'Steadiness';
+
+  @override
+  String get healthWalkingAsymmetry => 'Asymmetry';
+
+  @override
+  String get healthDoubleSupport => 'Double Support';
+
+  @override
+  String get healthSixMinWalk => '6-Min Walk';
+
+  @override
+  String get healthAfibBurden => 'AFib Burden';
+
+  @override
+  String get healthWorkoutEffort => 'Workout Effort';
+
+  @override
+  String get healthExportGpx => 'Export GPX';
+
+  @override
+  String healthRoutePoints(int count) {
+    return '$count GPS pts';
+  }
+
+  @override
+  String healthElevationGain(String meters) {
+    return '↑ $meters m';
+  }
+
+  @override
+  String get healthHeight => 'Height';
+
+  @override
+  String get healthBmi => 'BMI';
+
+  @override
+  String get healthLeanBodyMass => 'Lean Body Mass';
+
+  @override
+  String get healthMoveTime => 'Move Time';
+
+  @override
+  String get healthCyclingDistance => 'Cycling';
+
+  @override
+  String get healthSwimmingDistance => 'Swimming';
+
+  @override
+  String healthAlertHighHr(int count) {
+    return 'High HR ×$count';
+  }
+
+  @override
+  String healthAlertLowHr(int count) {
+    return 'Low HR ×$count';
+  }
+
+  @override
+  String healthAlertIrregularRhythm(int count) {
+    return 'Irregular Rhythm ×$count';
+  }
+
+  @override
+  String healthAlertSleepApnea(int count) {
+    return 'Sleep Apnea ×$count';
+  }
+
+  @override
+  String get noMatchingApps => 'No matching apps';
+
+  @override
+  String get noMatchingWatchFaces => 'No matching watch faces';
+
+  @override
+  String get noMatchingItems => 'No matching options';
+
+  @override
+  String get forgetSavedWatch => 'Remove Saved Watch';
+
+  @override
+  String get forgetSavedWatchDetail =>
+      'Removes the saved watch pairing and keys from this device so you can pair again. If the watch still shows paired, erase or unpair it on the watch too.';
+
+  @override
+  String get forgetSavedWatchAction => 'Remove Watch';
+
+  @override
+  String get customFaceStudioTitle => 'Custom Face Studio';
+
+  @override
+  String get customFaceStudioSubtitle =>
+      '3D depth layers, dials, photos & live kaleidoscope';
+
+  @override
+  String get customFaceStudioNew => 'Create Custom Face';
+
+  @override
+  String get customFaceEnginePhotos3d => '3D Depth Face';
+
+  @override
+  String get customFaceEngineKaleidoscope => 'Live Kaleidoscope';
+
+  @override
+  String get customFaceTabPresets => 'Presets';
+
+  @override
+  String get customFaceTabBackdrop => 'Backdrop';
+
+  @override
+  String get customFaceTabLayers => 'Dial & 3D';
+
+  @override
+  String get customFaceTabClock => 'Clock';
+
+  @override
+  String get customFaceTabMotion => 'Motion';
+
+  @override
+  String get customFaceTabComplications => 'Widgets';
+
+  @override
+  String get customFaceDepthOverClock => '3D In Front of Clock';
+
+  @override
+  String get customFaceDepthBadge => '3D Depth Active';
+
+  @override
+  String get customFaceSavedDrafts => 'My Custom Designs';
+
+  @override
+  String get customFaceSaveDraft => 'Save Draft';
+
+  @override
+  String get customFaceDraftSaved => 'Saved to My Custom Designs';
+
+  @override
+  String get customFaceExportPackage => 'Export .watchface';
+
+  @override
+  String get customFaceExported => 'Exported .watchface package';
+
+  @override
+  String get customFaceAddToWatch => 'Add to Apple Watch';
+
+  @override
+  String get customFaceConnectToInstall =>
+      'Connect Watch to install (you can still save & export)';
+
+  @override
+  String get customFacePickPhoto => 'Choose Photo';
+
+  @override
+  String get customFaceAddText => 'Add Text';
+
+  @override
+  String get customFaceAddEmblem => 'Add Emblem';
+
+  @override
+  String get customFaceDragHint => 'Drag on Watch screen to position layer';
+
+  @override
+  String get customFaceCrownPreview => 'Digital Crown Rotation';
+
+  @override
+  String get customFaceUndo => 'Undo';
+
+  @override
+  String get customFaceRedo => 'Redo';
+
+  @override
+  String get customFaceSurpriseMe => 'Surprise Me';
+
+  @override
+  String get customFaceRemixImport => 'Remix .watchface';
+
+  @override
+  String get customFaceAutoTheme => 'Auto-Theme from Photo';
+
+  @override
+  String get customFaceDepthBrush => '3D Depth Brush';
+
+  @override
+  String get customFaceBrushErase => 'Eraser';
+
+  @override
+  String get customFaceBrushClear => 'Clear Mask';
+
+  @override
+  String get customFaceBrushHint =>
+      'Paint directly over your photo to lift the subject in front of the clock';
+
+  @override
+  String get customFaceAddSticker => 'Add PNG';
+
+  @override
+  String get customFaceMotionLive => 'Live Motion (Wrist Raise)';
+
+  @override
+  String get customFaceMotionImportVideo => 'Import Video';
+
+  @override
+  String get customFaceMotionGenerate => 'Animate Canvas';
+
+  @override
+  String get customFaceMotionActive => 'Live Motion Active';
+
+  @override
+  String get customFaceAllWatchColors => 'All 186 watchOS Colors';
+
+  @override
+  String get customFaceStyleColor => 'Filter Color';
+
+  @override
+  String get customFaceNumerals => 'Numerals Script';
+
+  @override
+  String get customFaceAotBrightness => 'Always-On Brightness';
+
+  @override
+  String get customFaceComplicationPods => 'Widget Frame Pods';
+
+  @override
+  String get customFaceSlides => 'Album Slides';
+
+  @override
+  String get customFaceAddSlide => 'Add Slide';
+
+  @override
+  String get customFaceLayerStack => 'Layer Stack';
+
+  @override
+  String get wifiCredentialsTitle => 'Wi-Fi for Watch';
+
+  @override
+  String get wifiCredentialsHint =>
+      'Enter your WPA2 Wi-Fi name and password. Bridge stores them encrypted in Android Keystore and sends them to your watch during setup and sync.';
+
+  @override
+  String get wifiSsidPlaceholder => 'Wi-Fi name (SSID)';
+
+  @override
+  String get wifiPasswordPlaceholder => 'Password (8–63 characters)';
+
+  @override
+  String get wifiSendToWatch => 'Save & Send to Watch';
+
+  @override
+  String get wifiSaveForSetup => 'Save Wi-Fi';
+
+  @override
+  String get wifiSendExisting => 'Send saved / phone Wi-Fi';
+
+  @override
+  String get wifiClearSaved => 'Clear saved Wi-Fi';
+
+  @override
+  String wifiSavedSubtitle(String ssid) {
+    return 'Saved: $ssid';
+  }
+
+  @override
+  String get wifiSavedHint =>
+      'Wi-Fi saved encrypted in Bridge. It will be sent automatically during watch setup or when you connect.';
+
+  @override
+  String get wifiClearedHint =>
+      'Saved Wi-Fi credentials were removed from Bridge.';
+
+  @override
+  String get wifiInvalidPasswordHint =>
+      'Enter a network name (1–32 bytes) and an ASCII WPA2 password (8–63 characters).';
+
+  @override
+  String get searchSettings => 'Search Settings';
+
+  @override
+  String get searchSettingsNoMatches => 'No matching settings';
+
+  @override
+  String get healthTab => 'Health';
+
+  @override
+  String get fitnessMode => 'Fitness';
+
+  @override
+  String get healthMode => 'Health';
+
+  @override
+  String get healthCategories => 'Health Categories';
+
+  @override
+  String get pinnedSection => 'Pinned';
+
+  @override
+  String get trendsSection => 'Trends';
+
+  @override
+  String get sleepScoreLabel => 'Sleep Efficiency (est.)';
+
+  @override
+  String get stepCountLabel => 'Step Count';
+
+  @override
+  String get stepDistanceLabel => 'Step Distance';
+
+  @override
+  String get newFacesHeroTitle => 'New Watch Faces';
+
+  @override
+  String get newFacesHeroSubtitle => 'The latest Apple Watch faces.';
+
+  @override
+  String get watchInfoTitle => 'About Watch';
+
+  @override
+  String get addWatchAction => 'Add Watch';
+
+  @override
+  String get currentFaceBadge => 'Current Watch Face';
+
+  @override
+  String get faceColorsTitle => 'Face Colors';
+
+  @override
+  String get heartCategory => 'Heart';
+
+  @override
+  String get sleepCategory => 'Sleep';
+
+  @override
+  String get vitalsCategory => 'Vitals';
+
+  @override
+  String get workoutsCategory => 'Workouts';
+
+  @override
+  String get ultraCategory => 'Ultra & Performance';
+
+  @override
+  String get activityDetailTitle => 'Activity Rings';
+
+  @override
+  String get viewAllFaces => 'See All';
+
+  @override
+  String get healthSharingSettings => 'Health sharing';
+
+  @override
+  String get healthSharingUnavailable => 'The request could not be completed.';
+
+  @override
+  String get healthConnectTitle => 'Share to Health Connect';
+
+  @override
+  String get healthConnectDescription =>
+      'Share permitted Watch data with Health Connect. Use Android Settings to manage access or delete shared records.';
+
+  @override
+  String get healthConnectPermissions => 'Manage permissions';
+
+  @override
+  String get healthConnectPermissionRequired => 'Permission required';
+
+  @override
+  String get healthConnectSharing => 'Sharing records…';
+
+  @override
+  String get healthConnectRetry => 'Sharing needs a retry';
+
+  @override
+  String get healthConnectRetryAction => 'Retry sharing';
+
+  @override
+  String get healthConnectUpToDate => 'Up to date';
+
+  @override
+  String get healthHistoryBackfill => 'Fetch Watch history';
+
+  @override
+  String get healthHistoryDescription =>
+      'Request older records your Watch still has. Sync resumes when the Watch reconnects.';
+
+  @override
+  String get healthHistoryPending => 'History sync queued';
+
+  @override
+  String get healthHistoryComplete => 'History sync complete';
+
+  @override
+  String get phoneServices => 'Phone Services';
+
+  @override
+  String get phoneCalls => 'Calls';
+
+  @override
+  String get phoneContacts => 'Contacts';
+
+  @override
+  String get phoneCallHistory => 'Call History';
+
+  @override
+  String get phoneSmsSync => 'Sync SMS';
+
+  @override
+  String get phoneSmsSend => 'Send SMS from Watch';
+
+  @override
+  String get phoneCallReady => 'Android call access is enabled';
+
+  @override
+  String get phoneCallAccess =>
+      'Mobile calls need the Bridge wearable call service enabled on Android.';
+
+  @override
+  String get phoneCallPermission => 'Allow outgoing calls';
+
+  @override
+  String get phoneCallNotificationAccess => 'Allow call notification access';
+
+  @override
+  String get phoneGrantPermission => 'Grant Android access';
+
+  @override
+  String get phoneSyncNow => 'Sync now';
+
+  @override
+  String get phoneSmsNumber => 'Receiving SIM number';
+
+  @override
+  String get phoneSaveNumber => 'Save receiving number';
+
+  @override
+  String get phoneSmsNumberNeeded =>
+      'Enter the phone number for the receiving SIM.';
+
+  @override
+  String get phoneSmsSimNeeded => 'Choose an SMS SIM in Android settings.';
+
+  @override
+  String get phoneSyncRunning => 'Syncing…';
+
+  @override
+  String get phoneSyncNeedsWatch => 'Connect your Apple Watch to sync.';
+
+  @override
+  String get phoneSyncConfirmed => 'Up to date';
+
+  @override
+  String get phoneSyncTransferred => 'Delivery acknowledged by Watch';
+
+  @override
+  String get phoneSyncRetry => 'Sync incomplete. Try again.';
+
+  @override
+  String get phoneSettingsUnavailable =>
+      'Phone settings unavailable. Try again.';
+
+  @override
+  String get androidWatchUnlock => 'Unlock phone with Apple Watch';
+
+  @override
+  String get androidWatchUnlockDetails =>
+      'Wear your unlocked, passcode-protected Watch nearby. After a failed fingerprint, Android can ask the Watch for a fresh proof. Bluetooth signal strength cannot measure distance or prevent relays.';
+
+  @override
+  String get openUnlockSettings => 'Open unlock settings';
+
+  @override
+  String get clockSyncTitle => 'Clock Sync';
+
+  @override
+  String get clockAlarms => 'Alarms';
+
+  @override
+  String get clockTimers => 'Timers';
+
+  @override
+  String get clockCities => 'World Clock';
+
+  @override
+  String get clockShareWithAndroid => 'Share with Android Clock';
+
+  @override
+  String get clockSendCities => 'Send Android cities to Watch';
+
+  @override
+  String get clockSendNow => 'Send Cities Now';
+
+  @override
+  String get clockBridgeUnavailable => 'Bridge is unavailable.';
+
+  @override
+  String get clockAppUnavailable => 'Phone sharing requires AOSP Clock.';
+
+  @override
+  String get clockRootRequired =>
+      'Phone sharing requires a rooted Bridge connection.';
+
+  @override
+  String get clockAlarmAppUnsupported =>
+      'This AOSP Clock build does not support alarm sharing.';
+
+  @override
+  String get clockWatchUnavailable => 'Waiting for Apple Watch.';
+
+  @override
+  String get clockSyncing => 'Syncing…';
+
+  @override
+  String get clockConfirming => 'Waiting for Clock to confirm the change.';
+
+  @override
+  String get clockRequestFailed => 'Clock sync needs a retry.';
+
+  @override
+  String get clockShortPaused => 'Resume the short paused timer to share it.';
+
+  @override
+  String get clockNoCities =>
+      'Add a city in Android Clock to send it to Watch.';
+
+  @override
+  String get clockSynced => 'Synced';
+
+  @override
+  String clockCitiesSent(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cities sent',
+      one: '1 city sent',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get clockNewTimer => 'New Watch Timer';
+
+  @override
+  String get clockTimerLabel => 'Label (optional)';
+
+  @override
+  String get clockPause => 'Pause';
+
+  @override
+  String get clockResume => 'Resume';
+
+  @override
+  String get clockStop => 'Stop';
+
+  @override
+  String get clockStart => 'Start';
+
+  @override
+  String get clockOn => 'On';
+
+  @override
+  String get clockOff => 'Off';
+
+  @override
+  String get healthExportAppleXml => 'Export Apple Health XML';
+
+  @override
+  String get healthBloodGlucose => 'Blood Glucose';
+
+  @override
+  String get healthBasalBodyTemp => 'Basal Body Temp';
+
+  @override
+  String get healthSoundReduction => 'Sound Reduction';
+
+  @override
+  String get healthWaistCircumference => 'Waist';
+
+  @override
+  String get healthStairAscent => 'Stair Ascent';
+
+  @override
+  String get healthStairDescent => 'Stair Descent';
+
+  @override
+  String get healthRowingSpeed => 'Rowing Speed';
+
+  @override
+  String get healthSkiingSpeed => 'XC Skiing Speed';
+
+  @override
+  String get healthPaddleSpeed => 'Paddle Speed';
+
+  @override
+  String get healthPhysicalEffort => 'Physical Effort';
+
+  @override
+  String get healthSwimStrokes => 'Swim Strokes';
+
+  @override
+  String get healthPushCount => 'Pushes';
+
+  @override
+  String get healthWheelchairDistance => 'Wheelchair';
+
+  @override
+  String get healthSnowSportsDistance => 'Snow Sports';
+
+  @override
+  String get healthPaddleDistance => 'Paddle Sports';
+
+  @override
+  String get healthRowingDistance => 'Rowing';
+
+  @override
+  String get healthXcSkiingDistance => 'XC Skiing';
+
+  @override
+  String get healthSkatingDistance => 'Skating';
+
+  @override
+  String get healthDietaryEnergy => 'Dietary Energy';
+
+  @override
+  String get healthDietaryCaffeine => 'Caffeine';
+
+  @override
+  String get healthAlertsRecent => 'Health alerts';
+
+  @override
+  String healthAlertHypertension(int count) {
+    return 'Hypertension (30d) ×$count';
+  }
+
+  @override
+  String healthAlertLowCardioFitness(int count) {
+    return 'Low Cardio Fitness (30d) ×$count';
+  }
+
+  @override
+  String healthAlertAudioExposure(int count) {
+    return 'Loud Environment (7d) ×$count';
+  }
+
+  @override
+  String healthAlertHeadphoneAudio(int count) {
+    return 'Loud Headphones (7d) ×$count';
+  }
+
+  @override
+  String healthAlertWalkingSteadiness(int count) {
+    return 'Walking Steadiness (30d) ×$count';
+  }
+
+  @override
+  String get healthSleepSevenDayTrend => '7-Night Sleep Trend';
+
+  @override
+  String get healthVitalsSevenDayTrend => '7-Day Vitals Trend';
+
+  @override
+  String get bodyMeasurementsCategory => 'Body Measurements';
+
+  @override
+  String get mobilityCategory => 'Mobility';
+
+  @override
+  String get hearingCategory => 'Hearing';
+
+  @override
+  String get cycleSymptomsCategory => 'Cycle & Symptoms';
+
+  @override
+  String get mindfulnessHygieneCategory => 'Mindfulness & Hygiene';
+
+  @override
+  String get healthWellnessSection => 'WELLNESS & HYGIENE';
+
+  @override
+  String get healthHandwashing => 'Handwashing';
+
+  @override
+  String get healthToothbrushing => 'Toothbrushing';
+
+  @override
+  String get healthMenstrualFlow => 'Menstrual Flow';
+
+  @override
+  String get healthIntermenstrualBleeding => 'Spotting (30d)';
+
+  @override
+  String get healthOvulationTest => 'Ovulation Test';
+
+  @override
+  String get healthCervicalMucus => 'Cervical Mucus';
+
+  @override
+  String get healthRecentSymptoms => 'Recent Symptoms (7d)';
+
+  @override
+  String get healthNoObservedCategories =>
+      'Observed health categories will appear here once synced from your Apple Watch.';
+
+  @override
+  String healthWorkoutStrokes(int count) {
+    return '$count strokes';
+  }
+
+  @override
+  String healthWorkoutFlights(int count) {
+    return '$count flights';
+  }
+
+  @override
+  String get notificationWatchSettingsSection => 'Watch Settings';
+
+  @override
+  String get notificationWatchSettingsFooter =>
+      'Synced natively with your Apple Watch.';
+
+  @override
+  String get notificationIndicatorDescription =>
+      'Show a red dot at the top of the watch face for unread notifications.';
+
+  @override
+  String get notificationShowSummaryWhenLocked => 'Show Summary When Locked';
+
+  @override
+  String get notificationShowSummaryWhenLockedDescription =>
+      'Show brief notification summaries while your Apple Watch is locked.';
+
+  @override
+  String get notificationTapToShowFull => 'Tap to Show Full Notification';
+
+  @override
+  String get notificationTapToShowFullDescription =>
+      'Hide notification details until you tap the alert on your watch.';
+
+  @override
+  String get notificationCoverToMuteDescription =>
+      'Rest your palm on the watch display to silence alerts.';
+
+  @override
+  String get notificationForwardingSection => 'Phone Forwarding';
+
+  @override
+  String get notificationWhenPhoneUnlocked => 'When Phone Is Unlocked';
+
+  @override
+  String get notificationScreenOnAlways => 'Always';
+
+  @override
+  String get notificationScreenOnQuietly => 'Quietly';
+
+  @override
+  String get notificationScreenOnSkip => 'Skip';
+
+  @override
+  String get notificationScreenOnAlwaysDescription =>
+      'Alert on your watch even while you are using your phone.';
+
+  @override
+  String get notificationScreenOnQuietlyDescription =>
+      'Deliver silently to Notification Center on your watch while using your phone.';
+
+  @override
+  String get notificationScreenOnSkipDescription =>
+      'Do not forward new alerts while your phone screen is unlocked.';
+
+  @override
+  String get notificationMirrorDnd => 'Mirror Android Do Not Disturb';
+
+  @override
+  String get notificationMirrorDndDescription =>
+      'Suppress Watch alerts while Do Not Disturb is active on your phone.';
+
+  @override
+  String get notificationFilterQuietOff => 'Quiet & Off';
+
+  @override
+  String get notificationEnableAll => 'Enable All';
+
+  @override
+  String get notificationDisableAll => 'Disable All';
+
+  @override
+  String notificationSummaryCounts(int blocked, int quiet) {
+    return '$blocked off · $quiet quiet';
+  }
+
+  @override
+  String get notificationAppStatusOff => 'Off';
+
+  @override
+  String get notificationAppStatusQuiet => 'Deliver Quietly';
+
+  @override
+  String get notificationAppStatusRecent => 'Recent';
+
+  @override
+  String get notificationAppAlertDelivery => 'Alert Delivery';
+
+  @override
+  String get notificationAppAllowNotifications => 'Allow Notifications';
+
+  @override
+  String get notificationAppDeliverQuietly => 'Deliver Quietly';
+
+  @override
+  String get notificationAppNotificationsOff => 'Notifications Off';
+
+  @override
+  String get notificationGroupingSection => 'Notification Grouping';
+
+  @override
+  String get notificationGroupingAuto => 'Automatically';
+
+  @override
+  String get notificationGroupingByApp => 'By App';
+
+  @override
+  String get notificationGroupingOff => 'Off';
+
+  @override
+  String get notificationSoundSection => 'Sound';
+
+  @override
+  String get notificationSoundOff => 'Sound Off';
+
+  @override
+  String get notificationTestSection => 'Test & Diagnostics';
+
+  @override
+  String get notificationCustomizeTest => 'Customize Test Message';
+
+  @override
+  String get notificationTestTitlePlaceholder => 'Title (optional)';
+
+  @override
+  String get notificationTestMessagePlaceholder => 'Message (optional)';
+
+  @override
+  String get notificationTestDeliveredTitle => 'Delivered to Apple Watch';
+
+  @override
+  String get notificationTestWaiting => 'Waiting for Apple Watch confirmation…';
+
+  @override
+  String get notificationTestTimedOutTitle => 'No Confirmation Received';
+
+  @override
+  String get notificationTestTimedOutDetails =>
+      'The alert was queued, but your Apple Watch did not acknowledge it within 15 seconds.';
+
+  @override
+  String get notificationDeliveryDiagnostics => 'Recent Delivery Diagnostics';
+
+  @override
+  String get notificationDiagnosticsEmpty =>
+      'No recent delivery events recorded yet.';
+
+  @override
+  String get notificationDiagnosticsPrivacyNote =>
+      'Only package IDs, timestamps, and status codes are recorded — never notification text.';
+
+  @override
+  String get notificationLastWatchAlertPlayed => 'Last Watch alert: Played';
+
+  @override
+  String get notificationLastWatchAlertSuppressed =>
+      'Last Watch alert: Delivered quietly';
+
+  @override
+  String get notificationLastWatchAlertNone =>
+      'No Watch alert telemetry recorded yet';
+
+  @override
+  String get notificationDiagQueued => 'Queued';
+
+  @override
+  String get notificationDiagAppAck => 'Watch Acknowledged';
+
+  @override
+  String get notificationDiagLightsPlayed => 'Watch Alerted';
+
+  @override
+  String get notificationDiagLightsSuppressed => 'Delivered Quietly';
+
+  @override
+  String get notificationDiagFailed => 'Delivery Failed';
+
+  @override
+  String get notificationDiagExpired => 'Delivery Expired';
+
+  @override
+  String get notificationDiagRejected => 'Rejected';
+
+  @override
+  String get notificationDiagDismissed => 'Dismissed on Watch';
+
+  @override
+  String get notificationDiagReplied => 'Replied from Watch';
+
+  @override
+  String get notificationDiagAction => 'Action from Watch';
+
+  @override
+  String get notificationDiagSnoozed => 'Snoozed on Watch';
+
+  @override
+  String get companionServicesSection => 'Media & Services';
+
+  @override
+  String get companionServicesFooter =>
+      'Control media playback and live companion feeds mirrored to your Apple Watch.';
+
+  @override
+  String get watchSettingStoredOfflineNotice =>
+      'Saved on this device. Changes will sync when your Apple Watch connects.';
+
+  @override
+  String get watchSettingUnpairedNotice =>
+      'Pair an Apple Watch to view and change Watch settings.';
+
+  @override
+  String get watchSettingCommandRejected =>
+      'This setting change was rejected. Try again when your Apple Watch is ready.';
+
+  @override
+  String get watchSettingCommandFailed =>
+      'Could not send setting to Apple Watch. Check the connection and try again.';
+
+  @override
+  String get watchSettingDismiss => 'Dismiss';
+
+  @override
+  String get displayBrightnessTitle => 'Display & Brightness';
+
+  @override
+  String get displayBrightnessHeader => 'Brightness';
+
+  @override
+  String get displayBrightnessLow => 'Low';
+
+  @override
+  String get displayBrightnessMedium => 'Medium';
+
+  @override
+  String get displayBrightnessHigh => 'High';
+
+  @override
+  String get displayAlwaysOnHideComplications => 'Hide Sensitive Complications';
+
+  @override
+  String get displayAlwaysOnFooter =>
+      'Always-On keeps the watch face visible when your wrist is down. Hide sensitive complications to obscure personal data while dimmed.';
+
+  @override
+  String get displayTextSize => 'Text Size';
+
+  @override
+  String get displayTextSizePreview =>
+      'Apps that support Dynamic Type will adjust to your preferred reading size.';
+
+  @override
+  String get displayWakeSection => 'Wake';
+
+  @override
+  String get displayWakeOnCrownUp => 'Wake on Crown Up';
+
+  @override
+  String get displayWakeDuration => 'Wake Duration';
+
+  @override
+  String get displayWakeFor15Seconds => 'Wake for 15 Seconds';
+
+  @override
+  String get displayWakeFor70Seconds => 'Wake for 70 Seconds';
+
+  @override
+  String get displayWakeDurationFooter =>
+      'Choose how long the Apple Watch display stays on when you tap to wake it.';
+
+  @override
+  String get appViewTitle => 'App View';
+
+  @override
+  String get appViewGrid => 'Grid View';
+
+  @override
+  String get appViewList => 'List View';
+
+  @override
+  String get appViewFooter =>
+      'Choose whether apps on your Apple Watch appear as a cloud of icons in Grid View or an alphabetical List View.';
+
+  @override
+  String get watchOrientationTitle => 'Watch Orientation';
+
+  @override
+  String get orientationWearWatchOn => 'Wear Watch On';
+
+  @override
+  String get orientationCrownOnLeft => 'Digital Crown on Left Side';
+
+  @override
+  String get orientationCrownOnRight => 'Digital Crown on Right Side';
+
+  @override
+  String get orientationFooter =>
+      'Choosing your wrist and Digital Crown preference lets Apple Watch wake when you raise your wrist and orient the display properly.';
+
+  @override
+  String get returnToClockTitle => 'Return to Clock';
+
+  @override
+  String get returnToClockAlways => 'Always';
+
+  @override
+  String get returnToClockAfter2Minutes => 'After 2 Minutes';
+
+  @override
+  String get returnToClockAfter1Hour => 'After 1 Hour';
+
+  @override
+  String get returnToClockPressCrown => 'When Digital Crown Pressed';
+
+  @override
+  String get returnToClockFooter =>
+      'Choose when Apple Watch returns to the watch face from an open app after the screen sleeps.';
+
+  @override
+  String get generalAutoLaunchSection => 'Auto-Launch';
+
+  @override
+  String get generalAutoLaunchAudioApps => 'Auto-Launch Audio Apps';
+
+  @override
+  String get generalAutoLaunchPhone => 'Auto-Launch Phone Controls';
+
+  @override
+  String get generalFeaturesSection => 'Features';
+
+  @override
+  String get generalNightstandMode => 'Nightstand Mode';
+
+  @override
+  String get generalEnableScreenshots => 'Enable Screenshots';
+
+  @override
+  String get generalBackgroundAppRefresh => 'Background App Refresh';
+
+  @override
+  String get generalHandoff => 'Enable Handoff';
+
+  @override
+  String get generalFocusSection => 'Focus & Do Not Disturb';
+
+  @override
+  String get generalMirrorDnd => 'Mirror Do Not Disturb';
+
+  @override
+  String get generalWorkoutDnd => 'Workout Do Not Disturb';
+
+  @override
+  String get generalUnitsSection => 'Units & Measurement';
+
+  @override
+  String get generalTemperatureUnit => 'Temperature';
+
+  @override
+  String get unitCelsius => 'Celsius (°C)';
+
+  @override
+  String get unitFahrenheit => 'Fahrenheit (°F)';
+
+  @override
+  String get generalMeasurementSystem => 'Measurement System';
+
+  @override
+  String get unitMetric => 'Metric';
+
+  @override
+  String get unitUS => 'US';
+
+  @override
+  String get unitUK => 'UK';
+
+  @override
+  String get watchClockTitle => 'Clock';
+
+  @override
+  String get clockWatchSettingsSection => 'Watch Clock';
+
+  @override
+  String get clockSpeakTime => 'Speak Time';
+
+  @override
+  String get clockSpeakTimeControlWithSilent => 'Control With Silent Mode';
+
+  @override
+  String get clockSpeakTimeAlways => 'Always Speak';
+
+  @override
+  String get clockSpeakTimeCharacterVoice => 'Character Voices';
+
+  @override
+  String get clockChimes => 'Chimes';
+
+  @override
+  String get clockChimesSchedule => 'Schedule';
+
+  @override
+  String get clockChimesHourly => 'Hourly';
+
+  @override
+  String get clockChimesEvery30Minutes => 'Every 30 Minutes';
+
+  @override
+  String get clockChimesEvery15Minutes => 'Every 15 Minutes';
+
+  @override
+  String get clockChimesSound => 'Sounds';
+
+  @override
+  String get clockChimesBells => 'Bells';
+
+  @override
+  String get clockChimesBirds => 'Birds';
+
+  @override
+  String get clockTapticTime => 'Taptic Time';
+
+  @override
+  String get clockTapticTimeStyle => 'Taptic Time Style';
+
+  @override
+  String get clockTapticTimeDigits => 'Digits';
+
+  @override
+  String get clockTapticTimeTerse => 'Terse';
+
+  @override
+  String get clockTapticTimeMorse => 'Morse Code';
+
+  @override
+  String get clockTapticTimeSpeed => 'Taptic Time Speed';
+
+  @override
+  String get clockAndroidSyncSection => 'Android Clock Sync';
+
+  @override
+  String get soundsHapticsTitle => 'Sounds & Haptics';
+
+  @override
+  String get soundsHapticsSection => 'Haptics';
+
+  @override
+  String get soundsProminentHaptic => 'Prominent Haptic';
+
+  @override
+  String get soundsHapticsFooter =>
+      'Crown Haptics gives tactile feedback when you rotate the Digital Crown. Prominent Haptic pre-announces common alerts.';
+
+  @override
+  String get soundsGesturesSection => 'Gestures & Alerts';
+
+  @override
+  String get soundsAudioControlTitle => 'Controlled on Apple Watch';
+
+  @override
+  String get soundsAudioControlNotice =>
+      'Silent Mode, Alert Volume, and Haptic Alert Strength are controlled directly on your Apple Watch. watchOS manages live audio levels over Apple\'s separate NanoAudioControl protocol rather than preference sync.';
+
+  @override
+  String get gesturesTitle => 'Gestures';
+
+  @override
+  String get gesturesHandSection => 'Hand Gestures';
+
+  @override
+  String get gesturesAllHandGestures => 'All Hand Gestures';
+
+  @override
+  String get gesturesHandFooter =>
+      'Enable one-handed watchOS gestures such as Double Tap and Wrist Flick.';
+
+  @override
+  String get gesturesDoubleTapPlayback => 'Playback';
+
+  @override
+  String get gesturesDoubleTapPlayPause => 'Play / Pause';
+
+  @override
+  String get gesturesDoubleTapSkip => 'Skip';
+
+  @override
+  String get gesturesDoubleTapSmartStack => 'Smart Stack';
+
+  @override
+  String get gesturesDoubleTapAdvance => 'Advance';
+
+  @override
+  String get gesturesDoubleTapSelect => 'Select';
+
+  @override
+  String get gesturesIgnoreVisionPro => 'Ignore While Wearing Apple Vision Pro';
+
+  @override
+  String get gesturesDoubleTapFooter =>
+      'Tap your index finger and thumb together twice to control media playback or browse your Smart Stack.';
+
+  @override
+  String get gesturesWristCoverSection => 'Wrist & Cover';
+
+  @override
+  String get gesturesWristFlick => 'Wrist Flick';
+
+  @override
+  String get gesturesWristCoverFooter =>
+      'Flick your wrist away to dismiss alerts and timers, or cover the display with your palm to mute incoming alerts.';
+
+  @override
+  String get accessibilityTitle => 'Accessibility';
+
+  @override
+  String get accessibilityVisionSection => 'Vision';
+
+  @override
+  String get accessibilityZoom => 'Zoom';
+
+  @override
+  String get accessibilityGrayscale => 'Grayscale';
+
+  @override
+  String get accessibilityReduceTransparency => 'Reduce Transparency';
+
+  @override
+  String get accessibilityIncreaseContrast => 'Increase Contrast';
+
+  @override
+  String get accessibilityOnOffLabels => 'On/Off Labels';
+
+  @override
+  String get accessibilityButtonShapes => 'Button Shapes';
+
+  @override
+  String get accessibilityMinimumBrightness => 'Minimum Brightness';
+
+  @override
+  String get accessibilityVisionFooter =>
+      'Minimum Brightness raises the dimmest display floor so text remains easier to read in dark environments.';
+
+  @override
+  String get accessibilityMotionSection => 'Motion';
+
+  @override
+  String get accessibilityReduceMotion => 'Reduce Motion';
+
+  @override
+  String get accessibilityAutoplayMessageEffects => 'Auto-Play Message Effects';
+
+  @override
+  String get accessibilityMotionFooter =>
+      'Reduce Motion limits user interface animations, including icon parallax and app transitions.';
+
+  @override
+  String get accessibilityHearingSection => 'Hearing';
+
+  @override
+  String get accessibilityMonoAudio => 'Mono Audio';
+
+  @override
+  String get accessibilityAudioBalance => 'Audio Balance';
+
+  @override
+  String get accessibilityAudioBalanceLeftShort => 'L';
+
+  @override
+  String get accessibilityAudioBalanceRightShort => 'R';
+
+  @override
+  String get accessibilityAudioBalanceCenter => 'Center';
+
+  @override
+  String accessibilityAudioBalanceLeft(int percent) {
+    return 'Left $percent%';
+  }
+
+  @override
+  String accessibilityAudioBalanceRight(int percent) {
+    return 'Right $percent%';
+  }
+
+  @override
+  String get accessibilityAudioBalanceFooter =>
+      'Combine left and right audio channels with Mono Audio, or adjust the stereo volume balance between left and right channels.';
+
+  @override
+  String get accessibilityMotorSection => 'Motor';
+
+  @override
+  String get accessibilityAssistiveTouch => 'AssistiveTouch';
+
+  @override
+  String get accessibilityQuickActions => 'Quick Actions';
+
+  @override
+  String get accessibilityQuickActionsWhenAssistiveTouch =>
+      'When AssistiveTouch Is On';
+
+  @override
+  String get accessibilityQuickActionsOn => 'On';
+
+  @override
+  String get accessibilityQuickActionsOff => 'Off';
+
+  @override
+  String get accessibilityMotorFooter =>
+      'Use AssistiveTouch and Quick Actions to navigate Apple Watch and respond to alerts without touching the display.';
+
+  @override
+  String get privacySensorsTitle => 'Privacy & Sensors';
+
+  @override
+  String get privacyHeartSection => 'Heart & Notifications';
+
+  @override
+  String get privacyHighHrThreshold => 'High Heart Rate Threshold';
+
+  @override
+  String get privacyLowHrThreshold => 'Low Heart Rate Threshold';
+
+  @override
+  String privacyHrBpmValue(int bpm) {
+    return '$bpm BPM';
+  }
+
+  @override
+  String get privacyIrregularRhythmNotifications =>
+      'Irregular Rhythm Notifications';
+
+  @override
+  String get privacyCardioFitnessNotifications =>
+      'Cardio Fitness Notifications';
+
+  @override
+  String get privacyHeartFooter =>
+      'Apple Watch can alert you when your heart rate stays above or below a selected threshold while inactive, or when irregular rhythms or low cardio fitness are detected.';
+
+  @override
+  String get privacyHealthSensorsSection => 'Health & Fitness Sensors';
+
+  @override
+  String get privacyFitnessTracking => 'Fitness Tracking';
+
+  @override
+  String get privacyTimeInDaylight => 'Time in Daylight';
+
+  @override
+  String get privacyHealthSensorsFooter =>
+      'Sensors measure body motion, respiratory rate during sleep, and ambient daylight exposure to populate Health and Activity metrics.';
+
+  @override
+  String get privacyBloodOxygenMeasurements => 'Blood Oxygen Measurements';
+
+  @override
+  String get privacyBloodOxygenInSleep => 'In Sleep Focus';
+
+  @override
+  String get privacyBloodOxygenInTheater => 'In Theater Mode';
+
+  @override
+  String get privacyBloodOxygenFooter =>
+      'Allow background Blood Oxygen measurements during Sleep Focus or Theater Mode. The bright red sensor light may be visible in dark rooms.';
+
+  @override
+  String get privacyLockScreenSection => 'Lock Screen Privacy';
+
+  @override
+  String get privacyShowComplicationsWhenLocked =>
+      'Show Complication Data When Locked';
+
+  @override
+  String get privacyShowComplicationsLockedFooter =>
+      'When off, personal data inside watch face complications is hidden whenever Apple Watch is locked.';
+}

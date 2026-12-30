@@ -1,0 +1,107 @@
+import 'package:flutter/foundation.dart';
+
+/// Implemented service groups, declared by the backend independently of connection readiness.
+final class WatchFeatures {
+  final bool known;
+  final Set<String> _available;
+  const WatchFeatures.unknown() : known = false, _available = const {};
+  WatchFeatures.fromMap(Map? value)
+    : known = value != null,
+      _available = Set.unmodifiable(
+        value?.entries
+                .where((e) => e.value == true)
+                .map((e) => e.key.toString()) ??
+            const <String>[],
+      );
+
+  bool supports(String feature) => _available.contains(feature);
+  bool get nativeFaces => supports('nativeFaces');
+  bool get watchSettings => supports('watchSettings');
+  bool get telemetry => supports('telemetry');
+  bool get phoneFind => supports('phoneFind');
+  bool get notifications => supports('notificationRelay');
+  bool get watchNotifications => supports('watchNotifications');
+  bool get softwareUpdates => supports('softwareUpdates');
+  bool get health => supports('health');
+  bool get appManagement => supports('appManagement');
+  bool get phoneServices => supports('phoneServices');
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is WatchFeatures &&
+          known == other.known &&
+          setEquals(_available, other._available);
+
+  @override
+  int get hashCode => Object.hash(known, Object.hashAllUnordered(_available));
+
+  bool supportsCommand(String method, [Map<String, dynamic>? arguments]) {
+    if (!known) return true;
+    if (method == 'setNotificationRelay' &&
+        arguments?['mode'] == 'watchNotificationSetting') {
+      return supports('notificationRelay') || supports('watchSettings');
+    }
+    if (method == 'sendNotification' || method == 'notificationDiagnostics') {
+      return supports('notificationRelay') || supports('watchNotifications');
+    }
+    final feature = featureForCommand(method);
+    return feature == null || supports(feature);
+  }
+
+  static String? featureForCommand(String method) => switch (method) {
+    'setActiveFace' ||
+    'duplicateNativeFace' ||
+    'removeNativeFace' ||
+    'reorderNativeFaces' ||
+    'updateNativeFace' ||
+    'addNativeFace' ||
+    'exportNativeFace' ||
+    'beginNativeFaceImport' ||
+    'appendNativeFaceImport' ||
+    'finishNativeFaceImport' ||
+    'cancelNativeFaceImport' ||
+    'refreshFaceCollection' ||
+    'setNativePigmentVisibility' ||
+    'setNativeMonogram' => 'nativeFaces',
+    'setWatchSetting' => 'watchSettings',
+    'refreshWatchState' => 'telemetry',
+    'pullHealth' ||
+    'backfillHealthHistory' ||
+    'startLiveHeartRate' ||
+    'stopLiveHeartRate' ||
+    'triggerHeartRateMeasurement' => 'health',
+    'querySoftwareUpdate' ||
+    'checkSoftwareUpdate' ||
+    'downloadSoftwareUpdate' ||
+    'installSoftwareUpdate' ||
+    'acceptSoftwareUpdateTerms' => 'softwareUpdates',
+    'stopPhonePing' || 'requestPhoneFlashPermission' => 'phoneFind',
+    'sendNotification' ||
+    'setNotificationRelay' ||
+    'listNotificationApps' ||
+    'getNotificationAppIcons' ||
+    'notificationDiagnostics' ||
+    'retryPendingNotifications' ||
+    'requestNotificationAccess' => 'notificationRelay',
+    'getCallsStatus' ||
+    'setCallsEnabled' ||
+    'getContactsStatus' ||
+    'setContactsEnabled' ||
+    'syncContacts' ||
+    'requestContactsPermission' ||
+    'getCallHistoryStatus' ||
+    'setCallHistoryEnabled' ||
+    'syncCallHistory' ||
+    'requestCallHistoryPermission' ||
+    'getSmsStatus' ||
+    'setSmsSyncEnabled' ||
+    'setSmsSendEnabled' ||
+    'setSmsReceivingNumber' ||
+    'syncSms' ||
+    'requestSmsPermission' ||
+    'requestSmsSendPermission' ||
+    'requestCallPhonePermission' => 'phoneServices',
+    _ => null,
+  };
+}
